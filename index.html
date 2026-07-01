@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newsletter | Jonas Fernandes</title>
+  <meta name="description" content="Inscreva-se para receber novidades sobre Programação, Engenharia de Dados, Inteligência Artificial e Tecnologia.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/869/869869.png">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JavaScript -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="topo">
+    <div class="container">
+      <strong class="logo">
+        <i class="fa-solid fa-moon"></i> Newsletter
+      </strong>
+      <button id="btnTema" class="btn" aria-label="Mudar para tema escuro">
+        🌙 Tema Escuro
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main class="container">
+    <section class="caixa fade-up">
+      <header class="cabecalho-form">
+        <div class="icone-news">
+          <i class="fa-solid fa-envelope-open-text"></i>
+        </div>
+        <h1>Inscreva-se</h1>
+        <p>
+          Receba conteúdos sobre <strong>Programação</strong>, <strong>Engenharia de Dados</strong>, <strong>IA</strong> e Tecnologia.
+        </p>
+        <small>Sem spam. Apenas conteúdos que agregam valor.</small>
+      </header>
+
+      <form id="formNewsletter" novalidate aria-live="polite">
+        <!-- Nome -->
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <div class="input-icon">
+            <i class="fa-solid fa-user"></i>
+            <input id="nome" type="text" autocomplete="name" placeholder="Digite seu nome" required>
+          </div>
+          <small class="erro"></small>
+        </div>
+
+        <!-- Email -->
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <div class="input-icon">
+            <i class="fa-solid fa-envelope"></i>
+            <input id="email" type="email" autocomplete="email" placeholder="Digite seu melhor e-mail" required>
+          </div>
+          <small class="erro"></small>
+        </div>
+
+        <button id="btnEnviar" type="submit" class="btn primario">
+          <span class="texto-btn">🚀 Quero receber novidades</span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ================= TOAST ================= -->
+  <div id="toast" class="toast" role="alert" aria-live="assertive">
+    <i class="fa-solid fa-circle-check"></i>
+    <span>Inscrição realizada com sucesso!</span>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="rodape">
+    <small>© <span id="ano"></span> • Desenvolvido por Jonas Fernandes</small>
+  </footer>
+</body>
+</html>
